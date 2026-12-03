@@ -1,31 +1,69 @@
+
 # SQL Portfolio
 
-Welcome to my SQL portfolio!
+## About Me
 
-I have nearly five years of professional experience in healthcare data entry and completed the Google Data Analytics Professional Certificate in 2024. This portfolio showcases my hands-on SQL projects as I continue developing my skills in data analytics.
+I have nearly five years of professional experience in
+healthcare data entry and completed the Google Data
+Analytics Professional Certificate in 2024.
+
+I am transitioning into data analytics and continuing
+to develop my skills through hands-on projects involving
+SQL, Excel, data cleaning, and visualization.
 
 ## Projects
 
-### Bike Share Stations
+### 1. Customer and Order Analytics
 
-SQL project exploring bike share station data.
+This project analyzes customer and sales data from
+January and February to explore order volume, product
+performance, revenue, and regional purchasing trends.
 
-### Customer and Order Analytics
+SQL techniques used:
+- Aggregate functions
+- INNER JOIN
+- Subqueries
+- GROUP BY and ORDER BY
+- DISTINCT
+- Revenue calculations
+- Data filtering
 
-SQL project exploring customer and order data.
+[View SQL Project](customer_order_analytics.sql)
 
-## Currently Developing
+### 2. Austin Bike Share Analysis
 
-- SQL data analysis
-- Data cleaning and validation
-- Excel reporting and dashboards
-- Data visualization
-- Business insights and reporting
+This project uses a Google BigQuery public dataset to
+identify the bike with the highest cumulative trip
+duration and its most frequent departure station.
 
-## Career Goals
+SQL techniques used:
+- Common Table Expressions (CTEs)
+- INNER JOIN
+- Aggregate functions
+- Table aliases
+- Data grouping and sorting
 
-I am currently seeking remote opportunities in data analytics, reporting, and data quality.
+[View SQL Project](austin_bikeshare_analysis.sql)
 
-## Connect with Me
+## Technical Skills
 
-LinkedIn: https://www.linkedin.com/in/rubyvrgs/
+- SQL
+- Microsoft Excel
+- Google BigQuery
+- Data Analysis
+- Data Cleaning
+- Data Validation
+- Data Visualization
+
+## Current Focus
+
+I am continuing to build my portfolio through projects
+involving data quality, business reporting, and
+exploratory data analysis.
+
+I am currently seeking remote opportunities in data
+analytics, reporting, and data quality.
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/rubyvrgs/)
